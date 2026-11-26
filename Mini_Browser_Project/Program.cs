@@ -1,4 +1,4 @@
-namespace MiniBrauzer
+namespace Mini_Browser_Project
 {
     internal static class Program
     {
