@@ -3,7 +3,7 @@ using System.Windows.Forms;
 using Microsoft.Web.WebView2.Core;
 using Microsoft.Web.WebView2.WinForms;
 
-namespace MiniBrauzer
+namespace Mini_Browser_Project
 {
     public partial class Form1 : Form
     {
