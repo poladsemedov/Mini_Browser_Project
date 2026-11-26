@@ -1,4 +1,4 @@
-﻿namespace MiniBrauzer
+﻿namespace Mini_Browser_Project
 {
     partial class Form1
     {
